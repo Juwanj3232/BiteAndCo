@@ -1,4 +1,4 @@
-# 🍔 Bite & Co. Food Hall
+# Bite & Co. Food Hall
 
 A robust, console-based multi-restaurant food hall ordering system built in Java. **Bite & Co.** simulates a real-world dining platform that handles multiple order types (Dine-In, Delivery, and Pickup), dynamic cart management, automated fee calculations, and polymorphic order processing.
 
@@ -6,7 +6,7 @@ Designed and developed from scratch as a portfolio project to demonstrate core C
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 * **Polymorphic Order Processing:** Leverages abstract classes and method overriding to handle unique business logic (such as service charges and delivery fees) dynamically based on the chosen fulfillment type.
 * **Unified Cart & Dynamic Pricing:** Allows items to be added to a centralized cart, automatically calculating sub-totals, service fees, or delivery charges with precise decimal formatting (`String.format("%.2f")`).
@@ -18,7 +18,7 @@ Designed and developed from scratch as a portfolio project to demonstrate core C
 
 ---
 
-## 🛠️ Tech Stack & Concepts
+## Tech Stack & Concepts
 
 * **Language:** Java
 * **Core OOP Principles:** 
@@ -30,7 +30,7 @@ Designed and developed from scratch as a portfolio project to demonstrate core C
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```text
 BiteAndCo/
